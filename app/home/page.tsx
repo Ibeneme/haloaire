@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Navbar from "@/components/Navbar";
 import LuxuryHero from "@/components/home/Hero";
 import LuxuryProducts from "@/components/home/LuxuryProducts";
 import ComingSoon from "@/components/home/ComingSoon";
